@@ -1,0 +1,23 @@
+h1 {
+    background-color: orange;
+    font-size: 120px;
+    font-style: italic;
+}
+
+.smallbox{
+    width: 300px;
+    background-color: red;
+    height: 300px;
+}
+.box-container{
+    display: flex;
+    justify-content: space-around;
+}
+
+h2 {
+    
+}
+
+.dakota {
+    text-align: center;
+}
